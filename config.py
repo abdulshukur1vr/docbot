@@ -1,0 +1,6 @@
+CHUNK_SIZE = 200
+MAX_CONTEXT_CHARS = 6000
+EMBED_MODEL = "nomic-embed-text"
+LLM_MODEL = "llama3"
+MEMORY_FILE = "memory.pkl"
+PDF_FOLDER = "RAG"
